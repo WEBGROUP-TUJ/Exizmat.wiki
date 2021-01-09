@@ -6,3 +6,8 @@
 ### Внимание: сайт имеет удобную адаптация как для мобильного, так и для десктопного вариантов просмотра.
 ## Вы увидите следующую страницу с интуитивно понятным интерфейсом.
 ![Homepage](https://github.com/UlugbekMuslitdinov/exizmat/blob/main/doc/images/homepage.png)
+#Регистрация пользователей
+## Нажав кнопку "Регистрация" можно в пару кликов создать новый аккаунт
+![Signup](https://github.com/UlugbekMuslitdinov/exizmat/blob/main/doc/images/signup.png)
+## или войти в уже существующий
+![Homepage](https://github.com/UlugbekMuslitdinov/exizmat/blob/main/doc/images/login.png)
