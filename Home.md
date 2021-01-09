@@ -1,5 +1,5 @@
 ## Для использования этого репозитория нужно получить права на использование от авторов проекта.
-Для этого обратитесь по почте [ulugbekmuslitdinov@gmail.com](mailto:ulugbekmuslitdinov@gmail.com).
+#### Для этого обратитесь по почте [ulugbekmuslitdinov@gmail.com](mailto:ulugbekmuslitdinov@gmail.com).
 Сайт является публично открытым для просмотра и использования.
  # Переход к сайту
 ### Чтобы перейти к сайту, вставьте в строке поиска своего браузера следующую ссылку: [https://intense-beyond-64731.herokuapp.com/](https://intense-beyond-64731.herokuapp.com/).
